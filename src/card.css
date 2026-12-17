@@ -1,0 +1,13 @@
+.card-container {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: calc(28.5% - 1rem);
+    border: 1px solid #ccc;
+    padding: 1rem;
+    border-radius: 8px;
+}

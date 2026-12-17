@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "title": "First Postl",
+      "content": "This is the content of the first post.",
+      "image": "https://www.journaldugeek.com/app/uploads/2025/09/google.jpg",
+      "id": 1
+    },
+    {
+      "title": "Article 1",
+      "content": "Content article 1",
+      "image": "https://lopinion.ma/media/uploads/70897961-49403783.jpg",
+      "id": 2
+    },
+    {
+      "title": "article 2",
+      "content": "Content article 2",
+      "image": "https://lopinion.ma/media/uploads/70897961-49403783.jpg",
+      "id": 3
+    },
+    {
+      "title": "Article 4",
+      "content": "is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation",
+      "image": "https://www.le-monde-actuel.fr/wp-content/uploads/2023/08/Google-Images.jpg",
+      "id": 4
+    }
+  ]
+}
