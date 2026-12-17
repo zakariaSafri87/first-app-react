@@ -1,3 +1,4 @@
+import axios from 'axios';
 import { useState } from 'react';
 
 function WeatherSearch({ onSearch, onGetLocation, loading }) {
@@ -19,9 +20,15 @@ function WeatherSearch({ onSearch, onGetLocation, loading }) {
         // }
 
         try {
-            const position = await fetch("http://ip-api.com/json");
-            const data = await position.json();
-            const { lat, lon } = data;
+            // ip-api.com (version gratuite) ne supporte pas HTTPS -> bloqué en prod (mixed content)
+
+            // const position = await axios("http://ip-api.com/json");
+            // const data = position.data;
+            // const { lat, lon } = data;
+
+            const position = await axios("https://get.geojs.io/v1/ip/geo.json");
+            const data = position.data;
+            const { latitude: lat, longitude: lon } = data;
 
 
             //console.log(data.lat, data.lon);
